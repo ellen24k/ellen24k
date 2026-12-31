@@ -1,6 +1,6 @@
 <div align=center>
   
-<!-- ![slice](https://capsule-render.vercel.app/api?type=waving&color=d3e3F5&height=200&text=Taeyoung's%20GitHub&fontAlign=60&fontAlignY=35&desc=Hi%20there!&descAlign=90&descAlignY=55&fontColor=ffffff) -->
+![slice](https://capsule-render.vercel.app/api?type=waving&color=d3e3F5&height=200&text=Taeyoung's%20GitHub&fontAlign=60&fontAlignY=35&desc=Hi%20there!&descAlign=90&descAlignY=55&fontColor=ffffff)
 
 <!--
 # _\*Tech Stack\*_
@@ -26,9 +26,9 @@
 <br><br>
 -->
 
-# _\*Github Stats\*_
+<!-- # _\*Github Stats\*_ -->
 
-<div>
+<!-- <div> -->
 <!--   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ellen24k&count_private=true&langs_count=10&layout=compact&theme=apprentice)" /> -->
 <!--   <img src="https://github-readme-stats.vercel.app/api?username=ellen24k&count_private=true&include_all_commits&show_icons=true&theme=apprentice" /> -->
 <!--   <a href="https://github.com/anuraghazra/github-readme-stats"> -->
@@ -38,9 +38,11 @@
     <!-- <img src="https://github-readme-stats.vercel.app/api?username=ellen24k&show_icons=true&theme=material-palenight&hide_border=true&bg_color=20232a&icon_color=58A6FF&text_color=fff&title_color=58A6FF&count_private=true" width=56% /> -->
 <!--   </a> -->
 <!--   <a href="https://github.com/ashutosh00710/github-readme-activity-graph"> -->
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=ellen24k&theme=react-dark&bg_color=20232a&hide_border=true&line=58A6FF&color=58A6FF" width=94%/>
+  
+    <!-- <img src="https://github-readme-activity-graph.vercel.app/graph?username=ellen24k&theme=react-dark&bg_color=20232a&hide_border=true&line=58A6FF&color=58A6FF" width=94%/> -->
+    
 <!--   </a>   -->
-</div>
+<!-- </div> -->
 
 <div>
   <a href="https://github.com/ellen24k/ellen24k">
