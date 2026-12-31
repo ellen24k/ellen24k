@@ -45,7 +45,7 @@
 </div>
 
 <div>
-  <a href="https://github.com/ellen24k/ellen24k">
+  <!-- <a href="https://github.com/ellen24k/ellen24k"> -->
     <!--
   <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fellen24k%2Fhit-counter&count_bg=%23444444&title_bg=%23888888&icon=github.svg&icon_color=%23000000&title=hits&edge_flat=false" alt="Hits">
   </a>
@@ -60,7 +60,7 @@
   -->
 </div>
 
-<img src="https://raw.githubusercontent.com/ellen24k/github-programmers-rank/master/lib/result.svg">
+<!-- <img src="https://raw.githubusercontent.com/ellen24k/github-programmers-rank/master/lib/result.svg"> -->
 
 
 ![footer](https://capsule-render.vercel.app/api?section=footer&type=waving&color=d3e3F5&height=150)
